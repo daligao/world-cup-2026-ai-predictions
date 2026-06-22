@@ -1,0 +1,32 @@
+{
+  "experiment": "6 AI Models vs 14 World Cup Matches",
+  "period": "26087",
+  "ticket_cost_cny": 8,
+  "blog_part1": "https://ordinarymantrying.com/6-ai-models-predict-world-cup-china-vs-us/",
+  "models": {
+    "china_camp": ["Kimi", "Doubao", "Qianwen"],
+    "us_camp": ["ChatGPT", "Claude", "Gemini"]
+  },
+  "key_split": {
+    "match": "Norway vs Senegal",
+    "china_ai": "Norway win (3)",
+    "us_ai": "Draw (1)",
+    "note": "The only match that split China AI vs US AI camp"
+  },
+  "matches": [
+    {"id":1,"home":"Netherlands","away":"Sweden","all_models":"Netherlands win","chatgpt_alone":"Draw","result":"Netherlands 5-1 Sweden","correct":"5 models (ChatGPT wrong)"},
+    {"id":2,"home":"France","away":"Iraq","all_models":"France win","result":"France 1-0 Iraq","correct":"All 6"},
+    {"id":3,"home":"Argentina","away":"Austria","all_models":"Argentina win","result":"Argentina 2-0 Austria","note":"Messi WC all-time top scorer","correct":"All 6"},
+    {"id":4,"home":"Germany","away":"Ivory Coast","all_models":"Germany win","result":"Germany 2-1 Ivory Coast","correct":"All 6"},
+    {"id":5,"home":"Japan","away":"Tunisia","all_models":"Japan win","result":"Japan 4-0 Tunisia","correct":"All 6"},
+    {"id":6,"home":"Spain","away":"Saudi Arabia","all_models":"Spain win","result":"Spain 4-0 Saudi Arabia","correct":"All 6"},
+    {"id":7,"home":"TBD","away":"TBD","all_models":"TBD","result":"TBD","correct":"TBD"},
+    {"id":8,"home":"TBD","away":"TBD","all_models":"TBD","result":"TBD","correct":"TBD"},
+    {"id":9,"home":"Norway","away":"Senegal","china_ai":"Norway win","us_ai":"Draw","result":"TBD - checking","correct":"TBD"},
+    {"id":10,"home":"TBD","away":"TBD","all_models":"TBD","result":"TBD","correct":"TBD"},
+    {"id":11,"home":"TBD","away":"TBD","all_models":"TBD","result":"TBD","correct":"TBD"},
+    {"id":12,"home":"TBD","away":"TBD","all_models":"TBD","result":"TBD","correct":"TBD"},
+    {"id":13,"home":"Portugal","away":"Uzbekistan","all_models":"Portugal win","result":"TBD","correct":"TBD"},
+    {"id":14,"home":"TBD","away":"TBD","all_models":"TBD","result":"TBD","correct":"TBD"}
+  ]
+}
